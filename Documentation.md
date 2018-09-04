@@ -1,0 +1,1 @@
+Full documentation for the full project setup wizard can be found [here](https://support.shotgunsoftware.com/hc/en-us/articles/115000067493-Integrations-Admin-Guide#Launching%20the%20setup%20wizard%20from%20Desktop)!
